@@ -11,7 +11,7 @@
 
 ## 👋 Hi, I'm Madhu Babu Mitta  
 📍 Nellore, Andhra Pradesh  
-🌐 *Portfolio:* *(Add link if available)*  
+<!--🌐 *Portfolio:* *(Add link if available)* -->
 🔗 GitHub: https://github.com/Madhu-Babu-26  
 🔗 LinkedIn: https://www.linkedin.com/in/madhu-babu-mittta/
 
