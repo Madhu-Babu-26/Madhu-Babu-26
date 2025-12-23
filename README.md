@@ -4,7 +4,7 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00BFFF&center=true&vCenter=true&width=800&lines=📊+Aspiring+Data+Scientist+|+Turning+Data+into+Decisions;👨‍💻+Python+•+SQL+•+Excel+•+Power+BI;🚀+Open+to+Data+Analytics+and+IT+Roles!" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00BFFF&center=true&vCenter=true&width=800&lines=📊+Aspiring+Data+Scientist+|+Turning+Data+into+Decisions;👨‍💻+Python+•+SQL+•+Excel+•+Power+BI+•+Machine Learning;🚀+Open+to+Data+Scientist+&+Data+Analytics+and+IT+Roles!" />
 </h3>
 
 ---
