@@ -4,13 +4,13 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00BFFF&center=true&vCenter=true&width=800&lines=📊+Aspiring+Data+Analyst+|+Turning+Data+into+Decisions;👨‍💻+Python+•+SQL+•+Excel+•+Power+BI;🚀+Open+to+Data+Analytics+and+IT+Roles!" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00BFFF&center=true&vCenter=true&width=800&lines=📊+Aspiring+Data+Scientist+|+Turning+Data+into+Decisions;👨‍💻+Python+•+SQL+•+Excel+•+Power+BI;🚀+Open+to+Data+Analytics+and+IT+Roles!" />
 </h3>
 
 ---
 
 ## 👋 Hi, I'm Madhu Babu Mitta  
-📍 Nellore, Andhra Pradesh  
+📍 Narasaraopet, Palnadu(DT), Andhra Pradesh  
 <!--🌐 *Portfolio:* *(Add link if available)* -->
 🔗 GitHub: https://github.com/Madhu-Babu-26  
 🔗 LinkedIn: https://www.linkedin.com/in/madhu-babu-mittta/
@@ -28,10 +28,9 @@
 ## 🛠️ Tech Skills  
 
 - **Programming :** `Python` • `Java`  
-- **Data Analytics :** `Exploratory Data Analysis` • `Data Cleaning`  
+- **Data Science & AI :** `Data Collection` • `Data Cleaning` • `Data Analysis` • `Data Visualization` • `Machine Learning` •`Deep Learning`
 - **Database :** `MySQL`  
-- **Visualization :** `Power BI` • `Tableau` • `Excel`  
-- **Tools :**  `Google Colab` • `Jupyter Notebook` • `VS Code`  
+- **Tools :** `Power BI` •`Excel` • `Jupyter Notebook` • `VS Code`  •`Google Colab`
 - **Libraries :** `Pandas` • `NumPy` • `Matplotlib` • `Seaborn`  
 - **Soft Skills :** `Problem Solving` • `Quick Learning` • `Communication` • `Attention to Detail`  
 
@@ -42,34 +41,25 @@
 - 📈 Working on **Power BI dashboards**  
 - 🧪 Building **ML projects & predictive models**  
 - 🧩 Learning **Feature Engineering & EDA techniques**  
-- 🔍 Preparing for **Data Analyst Roles**  
+- 🔍 Preparing for **Data Scientist & Data Analyst Roles**  
 
 ---
 
-## 🚀 Internship Experience  
-
-### 🧠 **Data Analyst Intern — Deloitte (Simulation)**  
-📅 *Feb 2025*  
-- Completed a **data analytics job simulation** involving data cleaning, visualization & insights generation.  
-- Worked with **Excel, SQL & BI tools** for data-driven decisions.  
-
----
-
-## 🔥 Featured Projects  
-
-### 📊 **Retail Sales EDA**
-🔗 *GitHub:* https://github.com/Madhu-Babu-26  
-- Analyzed 10,000+ Superstore sales records  
-- Visualized sales, profits, categories & regions  
-- Tools: `Python` • `Pandas` • `Seaborn` • `Matplotlib`
-
----
+## 🔥 Projects  
 
 ### 🚗 **Car Price Prediction (ML Project)**
-🔗 *GitHub:* https://github.com/Madhu-Babu-26  
+🔗 *GitHub:* https://github.com/Madhu-Babu-26/Car_Price_Prediction_Using_Machine_Learning
 - Built ML model to predict used car prices  
 - Applied **feature engineering & regression models**  
 - Tools: `Python` • `Regression` • `EDA`
+
+---
+
+### 📊 **Blinkit Sales Analysis (Python)**
+🔗 *GitHub:* https://github.com/Madhu-Babu-26/Blinkit-Sales-Analysis-Using-Python
+- Analyzed 10,000+ Blinkit sales records  
+- Visualized sales, profits, categories & regions  
+- Tools: `Python` • `Pandas` • `Seaborn` • `Matplotlib`
 
 ---
 
@@ -93,20 +83,22 @@
     <th>🔗 Links</th>
   </tr>
 
-  <tr>
-    <td>📊 Retail Sales EDA</td>
-    <td>Analyzed Superstore data & visualized trends</td>
-    <td>Python, Pandas, Seaborn</td>
-    <td><a href="https://github.com/Madhu-Babu-26">GitHub</a></td>
-  </tr>
+  
 
   <tr>
     <td>🚗 Car Price Prediction</td>
     <td>Predicted car resale values using ML models</td>
-    <td>Python, Regression, Pandas</td>
-    <td><a href="https://github.com/Madhu-Babu-26">GitHub</a></td>
+    <td>Python, Pandas, Numpy, Matplotlib, Seaborn, Random Forest Regressor, Sklearn  </td>
+    <td><a href="https://github.com/Madhu-Babu-26/Car_Price_Prediction_Using_Machine_Learning">GitHub</a></td>
   </tr>
 
+<tr>
+    <td>📊 Blinkit Sales Analysis (Python)</td>
+    <td>Analyzed Superstore data & visualized trends</td>
+    <td>Python, Pandas, Seaborn</td>
+    <td><a href="https://github.com/Madhu-Babu-26/Blinkit-Sales-Analysis-Using-Python">GitHub</a></td>
+  </tr>
+  
   <tr>
     <td>🍕 Pizza Sales Analysis (SQL)</td>
     <td>Advanced SQL queries for revenue analysis</td>
